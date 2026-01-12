@@ -1,0 +1,6 @@
+# Advanced Data Access Concepts
+1. ### Compiled queries
+2. ### DbContext pooling
+3. ### 
+
+
